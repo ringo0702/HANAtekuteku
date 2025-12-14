@@ -13,8 +13,9 @@ public struct Notebook: View {
             
             VStack{
                 DateColumn()
-                .padding(.top, 140)
+                .padding(.top, 130)
                 
+                DiaryPage()
                 Spacer()
             }   //VStack
             

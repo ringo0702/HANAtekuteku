@@ -14,9 +14,17 @@ struct DatePick: View {
         HStack(spacing: 5){
             ForEach(day, id: \.self){ days in
                 ZStack{
-                    Rectangle()
-                        .fill(.bg)
-                        .frame(width: 45, height: 46)
+                    if selectDay == days {
+                        Rectangle()
+                            .fill(.bg)
+                            .frame(width: 45, height: 46)
+                            .border(.mainPink.opacity(0.8), width: 1)
+                            .shadow(color:.mainPink ,radius: 2)
+                    }else{
+                        Rectangle()
+                            .fill(.bg)
+                            .frame(width: 45, height: 46)
+                    }
                     VStack{
                         Text(weekDay[days-1])
                             .zenFont(.medium, size: 9)

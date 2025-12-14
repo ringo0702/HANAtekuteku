@@ -23,7 +23,7 @@ struct GardenView: View {
                 .frame(maxWidth: 320)
                 Spacer()
             }   //VStack
-            .padding(.top, 140)
+            .padding(.top, 130)
         }   //ZStack
 
     }   //body

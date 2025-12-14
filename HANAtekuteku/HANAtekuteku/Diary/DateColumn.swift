@@ -42,7 +42,7 @@ struct DateColumn: View {
                 }   //VStack
             }   //ZStack
             .frame(height: 84)
-            DatePick()
+            DatePick(selectDay: 2)
                 .padding(.top, 16)
             DateMoveButton()
                 .padding(.top, 16)

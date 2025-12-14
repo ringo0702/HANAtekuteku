@@ -39,7 +39,7 @@ struct HomeView: View {
                     }
                     .frame(maxWidth: .infinity, maxHeight: 144)
                 }   //ZStack 今日のトピック
-                .padding(.top, 140)
+                .padding(.top, 130)
                 Spacer()
             }   //VStack
         }   //ZStack

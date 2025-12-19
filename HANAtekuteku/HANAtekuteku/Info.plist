@@ -17,11 +17,10 @@
 	<string></string>
 	<key>UIAppFonts</key>
 	<array>
-		<string>ZenMaruGothic-Regular.ttf</string>
-		<string>ZenMaruGothic-Medium.ttf</string>
-		<string>ZenMaruGothic-Light.ttf</string>
-		<string>ZenMaruGothic-Bold.ttf</string>
-		<string>ZenMaruGothic-Black.ttf</string>
+		<string>MPLUSRounded1c-Light.ttf</string>
+		<string>MPLUSRounded1c-Regular.ttf</string>
+		<string>MPLUSRounded1c-Medium.ttf</string>
+		<string>MPLUSRounded1c-Bold.ttf</string>
 	</array>
 </dict>
 </plist>

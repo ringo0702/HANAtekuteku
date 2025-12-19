@@ -25,21 +25,21 @@ extension View {
 }
 
 enum ZenFontWeight {
+    case light
     case regular
     case medium
     case bold
-    case black
-    
+
     var fontName: String {
         switch self {
+        case .light:
+            return "RoundedMplus1c-Light"
         case .regular:
-            return "ZenMaruGothic-Regular"
+            return "RoundedMplus1c-Regular"
         case .medium:
-            return "ZenMaruGothic-Medium"
+            return "RoundedMplus1c-Medium"
         case .bold:
-            return "ZenMaruGothic-Bold"
-        case .black:
-            return "ZenMaruGothic-Black"
+            return "RoundedMplus1c-Bold"
         }
     }
 }

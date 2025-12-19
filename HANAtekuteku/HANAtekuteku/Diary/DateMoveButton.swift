@@ -47,7 +47,9 @@ struct DateMoveButton: View {
         }   //HStack
         .frame(width: 370)
     }   //body
+        
 }   //View
+
 
 #Preview {
     DateMoveButton()

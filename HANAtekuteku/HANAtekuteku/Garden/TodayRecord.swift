@@ -38,21 +38,21 @@ struct TodayRecord:View {
                     //距離
                     HStack(alignment: .bottom,spacing: 4){
                         Text("3")
-                            .zenFont(.bold, size: 24)
+                            .zenFont(.medium, size: 24)
                         Text("km")
                             .zenFont(.medium, size: 16)
                     }
                     //歩数
                     HStack(alignment: .bottom,spacing: 4){
                         Text("8,334")
-                            .zenFont(.bold, size: 24)
+                            .zenFont(.medium, size: 24)
                         Text("歩")
                             .zenFont(.medium, size: 16)
                     }
                     //枚数
                     HStack(alignment: .bottom,spacing: 4){
                         Text("3")
-                            .zenFont(.bold, size: 24)
+                            .zenFont(.medium, size: 24)
                         Text("枚")
                             .zenFont(.medium, size: 16)
                     }

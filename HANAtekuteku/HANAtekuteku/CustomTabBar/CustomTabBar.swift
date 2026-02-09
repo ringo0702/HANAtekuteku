@@ -9,9 +9,9 @@ import SwiftUI
 struct CustomTabBar: View {
     @EnvironmentObject var select : globalVariables
 
-    let tabIcons = ["House", "PottedPlant", "CameraPlus", "MapTrifold", "Notebook"]
-    let tabIconsPink = ["House_p", "PottedPlant_p", "MapTrifold_p", "Notebook_p"]
-    let tabNames = ["ホーム", "ガーデン","フォト", "マップ", "日記"]
+    let tabIcons = ["House", "PottedPlant", "CameraPlus", "MapTrifold", "Notebook"]     // ページアイコン
+    let tabIconsPink = ["House_p", "PottedPlant_p", "MapTrifold_p", "Notebook_p"]       // ページアイコン(ピンク)
+    let tabNames = ["ホーム", "ガーデン","フォト", "マップ", "日記"]       // ページタイトル
     
     @State var image: UIImage?
     @State private var showCamera: Bool = false
@@ -22,7 +22,6 @@ struct CustomTabBar: View {
             Color.bg.ignoresSafeArea()
             // ビュー
             ZStack {
-                
                 switch select.selectedIndex {
                 case 0:
                     HomeView()
@@ -41,7 +40,6 @@ struct CustomTabBar: View {
                 VStack{
                     //上部タブ
                     HStack {
-                        //上部タブ中身
                         HStack{
                             //ページタイトル
                             if(select.selectedIndex == 0){
@@ -52,7 +50,6 @@ struct CustomTabBar: View {
                             }else{
                                 Text(tabNames[select.selectedIndex])
                                     .zenFont(.medium, size: 24)
-                                
                             }
                             Spacer()
                             //設定アイコン

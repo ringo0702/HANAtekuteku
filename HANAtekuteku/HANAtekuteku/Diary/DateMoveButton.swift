@@ -31,7 +31,7 @@ struct DateMoveButton: View {
             Button(action:{
                 
             }){
-                ZStack{
+                ZStack(){
                     Circle()
                         .fill(Color.mainGreen)
                         .frame(width: 20, height: 20)
